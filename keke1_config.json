@@ -3,7 +3,7 @@
   "sites": [
     {
       "key": "xbpq_keke1",
-      "name": "可可影视(keke1)",
+      "name": "可可影视",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,

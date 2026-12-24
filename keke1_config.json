@@ -1,5 +1,6 @@
 {
-  "spider": "",
+  "spider": "http://120.46.39.251/tvbox/tvboxqq/肥猫/spider.jar",
+
   "sites": [
     {
       "key": "keke1_xbpq",

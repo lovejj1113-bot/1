@@ -1,6 +1,5 @@
 {
   "spider": "http://120.46.39.251/tvbox/tvboxqq/肥猫/spider.jar",
-
   "sites": [
     {
       "key": "keke1_xbpq",
@@ -14,18 +13,16 @@
         "主页url": "https://www.keke1.app/",
         "请求头": "User-Agent$Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36#Referer$https://www.keke1.app/",
         "免嗅": "0",
-        "嗅探词": ".m3u8#.mp4#.flv#index.m3u8",
+        "嗅探词": ".m3u8#.mp4#.flv#index.m3u8#m3u8?",
         "数组": "<div class=\"module-item\">&&</a>",
         "图片": "data-original=\"&&\"",
-        "图片前缀": "https://vres.jzxjlj.com",
         "标题": "kekys.com</div>*v-item-title\">&&</div>",
         "副标题": "v-item-bottom\">&&</div>",
         "链接": "href=\"&&\"",
         "搜索模式": "1",
-        "搜索url": "https://www.keke1.app/search?k={wd}&page={pg}&t=na5fz0RJ4Z0Ci21LCfMYyQ==",
+        "搜索url": "https://www.keke1.app/search?k={wd}&page={pg}",
         "搜索数组": "class=\"search-result-item\"&&</a>",
         "搜索图片": "data-original=\"&&\"",
-        "搜索图片前缀": "https://vres.jzxjlj.com",
         "搜索标题": "class=\"title\">&&</div>",
         "搜索副标题": "class=\"search-result-item-header\">&&</div>",
         "搜索链接": "href=\"&&\"",
@@ -43,6 +40,13 @@
         "分类": "电影$1#连续剧$2#动漫$3#综艺纪录$4#短剧$6",
         "分类url": "https://www.keke1.app/show/{cateId}--{area}--{year}--{catePg}.html"
       }
+    }
+  ],
+  "parses": [
+    {
+      "name": "默认嗅探",
+      "type": 0,
+      "url": ""
     }
   ]
 }

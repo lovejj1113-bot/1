@@ -1,5 +1,5 @@
 {
-  "spider": http://120.46.39.251/tvbox/tvboxqq/饭太硬/spider.jar
+  "spider": "http://120.46.39.251/tvbox/tvboxqq/饭太硬/spider.jar,
   "sites": [
     {
       "key": "xbpq_keke1",

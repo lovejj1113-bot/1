@@ -2,15 +2,46 @@
   "spider": "",
   "sites": [
     {
-      "key": "kkys",
-      "name": "可可影视",
+      "key": "keke1_xbpq",
+      "name": "可可影视(XBPQ)",
       "type": 3,
-      "api": "csp_Keke",
+      "api": "csp_XBPQ",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "playerType": 2,
-      "jar": "http://m1839732.cf.caoni.ru/meow3.jar;md5;7ED8A8EB93D557777161C48E39814528"
+      "ext": {
+        "主页url": "https://www.keke1.app/",
+        "请求头": "User-Agent$Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36#Referer$https://www.keke1.app/",
+        "免嗅": "0",
+        "嗅探词": ".m3u8#.mp4#.flv#index.m3u8",
+        "数组": "<div class=\"module-item\">&&</a>",
+        "图片": "data-original=\"&&\"",
+        "图片前缀": "https://vres.jzxjlj.com",
+        "标题": "kekys.com</div>*v-item-title\">&&</div>",
+        "副标题": "v-item-bottom\">&&</div>",
+        "链接": "href=\"&&\"",
+        "搜索模式": "1",
+        "搜索url": "https://www.keke1.app/search?k={wd}&page={pg}&t=na5fz0RJ4Z0Ci21LCfMYyQ==",
+        "搜索数组": "class=\"search-result-item\"&&</a>",
+        "搜索图片": "data-original=\"&&\"",
+        "搜索图片前缀": "https://vres.jzxjlj.com",
+        "搜索标题": "class=\"title\">&&</div>",
+        "搜索副标题": "class=\"search-result-item-header\">&&</div>",
+        "搜索链接": "href=\"&&\"",
+        "影片年代": "detail-tags-item\">&&</a>",
+        "影片地区": "detail-tags-item\">&&</a>",
+        "简介": "detail-desc\">&&</div>",
+        "导演": "导演:</div>&&</div>",
+        "主演": "演员:</div>&&</div>",
+        "线路数组": "class=\"source-item&&</a>",
+        "线路标题": "source-item-label\">&&</span>",
+        "播放数组": "class=\"episode-list\"&&</div>",
+        "播放列表": "<a&&</a>",
+        "播放标题": "<span>&&</span>",
+        "播放链接": "href=\"&&\"",
+        "分类": "电影$1#连续剧$2#动漫$3#综艺纪录$4#短剧$6",
+        "分类url": "https://www.keke1.app/show/{cateId}--{area}--{year}--{catePg}.html"
+      }
     }
   ]
 }

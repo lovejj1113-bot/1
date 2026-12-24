@@ -1,44 +1,16 @@
 {
-  "spider": "http://120.46.39.251/tvbox/tvboxqq/饭太硬/spider.jar",
+  "spider": "",
   "sites": [
     {
-      "key": "xbpq_keke1",
+      "key": "kkys",
       "name": "可可影视",
       "type": 3,
-      "api": "csp_XBPQ",
+      "api": "csp_Keke",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": {
-        "请求头": "User-Agent$MOBILE_UA#Referer$https://www.keke1.app/",
-        "主页url": "https://www.keke1.app/",
-        "数组": "class=\"module-item\"&&</a>",
-        "标题": "title=\"&&\"",
-        "图片": "data-original=\"&&\"",
-        "副标题": "module-item-note\">&&</div>",
-        "链接": "href=\"&&\"",
-        "搜索url": "https://www.keke1.app/search?k={wd}&page={pg}",
-        "搜索模式": "1",
-        "搜索数组": "class=\"module-card-item\"&&</div></div>",
-        "搜索标题": "alt=\"&&\"",
-        "搜索图片": "data-original=\"&&\"",
-        "搜索链接": "href=\"&&\"",
-        "线路数组": "class=\"module-tab-item tab-item\"&&</div>",
-        "线路标题": "<span>&&</span>",
-        "播放数组": "class=\"module-play-list-content&&</div>",
-        "播放列表": "<a&&</a>",
-        "播放标题": "<span>&&</span>",
-        "播放链接": "href=\"&&\"",
-        "分类url": "https://www.keke1.app/show/{cateId}--------{catePg}---.html",
-        "分类": "电影$1#电视剧$2#动漫$3#综艺$4#短剧$6"
-      }
-    }
-  ],
-  "parses": [
-    {
-      "name": "默认嗅探",
-      "type": 0,
-      "url": ""
+      "playerType": 2,
+      "jar": "http://m1839732.cf.caoni.ru/meow3.jar;md5;7ED8A8EB93D557777161C48E39814528"
     }
   ]
 }

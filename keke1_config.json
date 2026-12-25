@@ -2,8 +2,8 @@
   "spider": "http://120.46.39.251/tvbox/tvboxqq/肥猫/spider.jar",
   "sites": [
     {
-      "key": "keke1_xbpq",
-      "name": "可可影视(XBPQ)",
+      "key": "https://www.jianpian.tv/",
+      "name": "荐片",
       "type": 3,
       "api": "csp_XBPQ",
       "searchable": 1,
